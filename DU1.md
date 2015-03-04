@@ -8,14 +8,13 @@ Implementujte Dijkstru na grafovej štruktúre z prednášky, teda:
 
 Napíšte nasledovné testy:
 
-* Spustenie na konkrétnom malom vstupe
+* test1: Spustenie na konkrétnom malom vstupe
 
-* pokiaľ ceny hrán sú 1, algoritmus dáva výsledky rovnaké ako BFS (pozor, treba domyslieť detaily)
+* test2: pokiaľ ceny hrán sú 1, algoritmus dáva výsledky rovnaké ako BFS (pozor, treba domyslieť detaily)
 
-* poriadne otestujte memo decorator (bude vyžadovať cca 4 testy)
+* test3: poriadne otestujte memo decorator (bude vyžadovať cca 4 testy)
 
-* vytvorím si náhodný graf (použite memo): Vrcholy sú všetky celé čísla, vrchol i spojím s vrcholom     j s pravdepodobnosťou
-
+* test4: vytvorím si náhodný graf (použite memo): Vrcholy sú všetky celé čísla, vrchol i spojím s vrcholom j s pravdepodobnosťou 
 
     p**abs(i-j) if abs(i-j)<100 else 0
 
