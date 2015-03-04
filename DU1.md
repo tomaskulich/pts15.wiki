@@ -14,7 +14,8 @@ Napíšte nasledovné testy:
 
 * poriadne otestujte memo decorator (bude vyžadovať cca 4 testy)
 
-* vytvorím si náhodný graf (použite memo): Vrcholy sú všetky celé čísla, vrchol i spojím s vrcholom j s pravdepodobnosťou
+* vytvorím si náhodný graf (použite memo): Vrcholy sú všetky celé čísla, vrchol i spojím s vrcholom     j s pravdepodobnosťou
+
 
     p**abs(i-j) if abs(i-j)<100 else 0
 
