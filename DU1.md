@@ -20,8 +20,10 @@ Napíšte nasledovné testy:
 
 kde p je nejaký vhodne zvolený parameter, napr. 0.8; cena hrany je uniformne vybraté náhodné číslo z intervalu &lt;0,1). Nech P je najkratšia cesta medzi vrcholmi A a B. Potom,
 
-- keď hociktorú hranu z P zlacním o X, tak aj cena najkratšej cesty z A do B sa zlacní o X
+- keď nejakú hranu z P zlacním o X, tak aj cena najkratšej cesty z A do B sa zlacní o X
 
-- keď hociktorú hranu mimo P zdražím o X, cena najkratšej cesty z A do B sa nezmení.
+- keď nejakú hranu mimo P zdražím o X, cena najkratšej cesty z A do B sa nezmení.
+
+(pokiaľ sa v teste vyskytuje nejaká náhodnosť, pustite test mnohokrát, nech to využijete)
 
 Pomocou takto spraveného Dijkstru vyriešte tento známy <a href="http://nrich.maths.org/5916"> problém </a>
